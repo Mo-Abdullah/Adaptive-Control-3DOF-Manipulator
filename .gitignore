@@ -1,0 +1,30 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+*.mex*
+slprj/
+sldrt/
+codegen/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Robust Position Tracking of a 3-DOF Manipulator Using Model Reference Adaptive Control"
+type: software
+authors:
+  - family-names: Abdullah
+    given-names: Mohamed H.
+    orcid: "https://orcid.org/0009-0006-9253-5994"
+  - family-names: Emran
+    given-names: Bara J.
+    orcid: "https://orcid.org/0000-0002-2927-2689"
+year: 2026
+license: BSD-3-Clause
+repository-code: "https://github.com/Mo-Abdullah/MRAC-3DOF-Manipulator"
+abstract: "MATLAB simulation code for direct and partial-indirect model reference adaptive control of a voltage-driven 3-DOF robotic manipulator."
+keywords:
+  - model reference adaptive control
+  - MRAC
+  - robotic manipulator
+  - ASPR filtering
+  - adaptive control
+  - trajectory tracking
+  - MATLAB
+preferred-citation:
+  type: conference-paper
+  title: "Robust Position Tracking of a 3-DOF Manipulator Using Model Reference Adaptive Control"
+  authors:
+    - family-names: Abdullah
+      given-names: Mohamed H.
+      orcid: "https://orcid.org/0009-0006-9253-5994"
+    - family-names: Emran
+      given-names: Bara J.
+      orcid: "https://orcid.org/0000-0002-2927-2689"
+  collection-title: "2026 8th International Youth Conference on Radio Electronics, Electrical and Power Engineering (REEPE)"
+  year: 2026
+  start: 1
+  end: 7
+  doi: "10.1109/REEPE69046.2026.11481442"
